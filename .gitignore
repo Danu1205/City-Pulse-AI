@@ -1,0 +1,38 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets
+data/
+*.wav
+*.mp3
+*.flac
+
+# Model checkpoints
+artifacts/*.pth
+artifacts/*.pt
+*.ckpt
+
+# Generated outputs
+outputs/
+logs/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
